@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unilog - Comprehensive Student Activity Records</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Landing Page -->
+        <div id="landingPage" class="page active">
+            <!-- Header -->
+            <header class="landing-header">
+                <nav class="landing-nav">
+                    <div class="nav-brand">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Unilog</span>
+                    </div>
+                    <div class="nav-actions">
+                        <button class="btn btn--outline" onclick="showLogin()">Login</button>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1 class="hero-title">Centralized Digital Platform for Comprehensive Student Activity Records</h1>
+                            <p class="hero-description">Empower students with verified digital profiles. Streamline faculty approvals. Transform institutional operations with comprehensive activity tracking and NAAC-ready analytics.</p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">0</span>
+                                    <span class="stat-label">Active Students</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">0</span>
+                                    <span class="stat-label">Faculty Members</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">0</span>
+                                    <span class="stat-label">Activities Tracked</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">None</span>
+                                    <span class="stat-label">NAAC Grade</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-demo">
+                            <div class="demo-card">
+                                <h3>Try Our Platform</h3>
+                                <p>Experience Unilog with different user perspectives</p>
+                                <div class="demo-buttons">
+                                    <button class="btn btn--primary" onclick="demoLogin('student')">
+                                        <i class="fas fa-user-graduate"></i>
+                                        Student Demo
+                                    </button>
+                                    <button class="btn btn--primary" onclick="demoLogin('faculty')">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                        Faculty Demo
+                                    </button>
+                                    <button class="btn btn--primary" onclick="demoLogin('admin')">
+                                        <i class="fas fa-user-cog"></i>
+                                        Admin Demo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="container">
+                    <h2 class="section-title">Key Platform Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <h3>Dynamic Student Dashboard</h3>
+                            <p>Real-time updates on academic performance, attendance, and credit-based activities with comprehensive progress tracking.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <h3>Activity Tracker</h3>
+                            <p>Upload and validate participation in conferences, workshops, certifications, internships, and extracurricular activities.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <h3>Faculty Approval Panel</h3>
+                            <p>Streamlined approval workflow with bulk operations, comments system, and real-time verification management.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-file-export"></i>
+                            </div>
+                            <h3>Digital Portfolio Generator</h3>
+                            <p>Auto-generated, downloadable portfolios in PDF and web formats with customizable templates and sharing controls.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h3>Analytics & Reporting</h3>
+                            <p>Generate comprehensive reports for NAAC, AICTE, NIRF compliance with advanced data visualization and insights.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h3>Integration Support</h3>
+                            <p>Seamless integration with existing LMS, ERP systems, and third-party educational platforms via robust APIs.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Benefits Section -->
+            <section class="benefits-section">
+                <div class="container">
+                    <h2 class="section-title">Transform Higher Education Records</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <h3>For Students</h3>
+                            <ul>
+                                <li>Verified digital portfolios for placements</li>
+                                <li>Comprehensive achievement tracking</li>
+                                <li>Better preparation for higher studies</li>
+                                <li>Professional profile building from day one</li>
+                            </ul>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <h3>For Faculty</h3>
+                            <ul>
+                                <li>Streamlined mentoring and tracking</li>
+                                <li>Real-time student progress data</li>
+                                <li>Efficient verification processes</li>
+                                <li>Data-driven decision making tools</li>
+                            </ul>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3>For Institutions</h3>
+                            <ul>
+                                <li>One-click NAAC compliance reports</li>
+                                <li>70% reduction in administrative paperwork</li>
+                                <li>Enhanced institutional ranking support</li>
+                                <li>Improved operational efficiency</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Login Modal -->
+        <div id="loginModal" class="modal hidden">
+            <div class="modal-overlay" onclick="hideLogin()"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Login to Unilog</h3>
+                    <button class="modal-close" onclick="hideLogin()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form class="login-form">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="role" class="form-label">Login As</label>
+                            <select id="role" class="form-control">
+                                <option value="student">Student</option>
+                                <option value="faculty">Faculty</option>
+                                <option value="admin">Administrator</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Login</button>
+                    </form>
+                    <div class="demo-section">
+                        <p class="demo-text">Or try our demo:</p>
+                        <div class="demo-buttons-modal">
+                            <button class="btn btn--outline" onclick="demoLogin('student')">Student Demo</button>
+                            <button class="btn btn--outline" onclick="demoLogin('faculty')">Faculty Demo</button>
+                            <button class="btn btn--outline" onclick="demoLogin('admin')">Admin Demo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Application Layout -->
+        <div id="appLayout" class="app-layout hidden">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-brand">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Unilog</span>
+                    </div>
+                </div>
+                <nav class="sidebar-nav" id="sidebarNav">
+                    <!-- Navigation items will be populated by JavaScript -->
+                </nav>
+                <div class="sidebar-footer">
+                    <div class="user-profile" id="userProfile">
+                        <!-- User profile info will be populated by JavaScript -->
+                    </div>
+                    <button class="btn btn--outline btn--sm" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Logout
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <header class="main-header">
+                    <div class="header-content">
+                        <h1 id="pageTitle">Dashboard</h1>
+                        <div class="header-actions">
+                            <div class="notifications">
+                                <button class="notification-btn">
+                                    <i class="fas fa-bell"></i>
+                                    <span class="notification-badge" id="notificationCount">3</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="content-area" id="contentArea">
+                    <!-- Content will be dynamically loaded here -->
+                </div>
+            </main>
+        </div>
+
+        <!-- Activity Upload Modal -->
+        <div id="activityModal" class="modal hidden">
+            <div class="modal-overlay" onclick="hideActivityModal()"></div>
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h3>Upload New Activity</h3>
+                    <button class="modal-close" onclick="hideActivityModal()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form class="activity-form" id="activityForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="activityType" class="form-label">Activity Type</label>
+                                <select id="activityType" class="form-control" required>
+                                    <option value="">Select Activity Type</option>
+                                    <option value="Conference">Conference</option>
+                                    <option value="Workshop">Workshop</option>
+                                    <option value="Certification">Certification</option>
+                                    <option value="Internship">Internship</option>
+                                    <option value="Competition">Competition</option>
+                                    <option value="Volunteering">Community Service</option>
+                                    <option value="Leadership">Leadership Role</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="activityDate" class="form-label">Date</label>
+                                <input type="date" id="activityDate" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="activityTitle" class="form-label">Title</label>
+                            <input type="text" id="activityTitle" class="form-control" placeholder="Enter activity title" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="activityDescription" class="form-label">Description</label>
+                            <textarea id="activityDescription" class="form-control" rows="4" placeholder="Describe the activity and your involvement" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="activityCredits" class="form-label">Credits/Points</label>
+                            <input type="number" id="activityCredits" class="form-control" min="0" max="10" placeholder="Enter credit points">
+                        </div>
+                        <div class="form-group">
+                            <label for="evidenceFile" class="form-label">Evidence/Certificate</label>
+                            <input type="file" id="evidenceFile" class="form-control" accept=".pdf,.jpg,.jpeg,.png">
+                            <small class="form-text">Upload certificates, photos, or documents as evidence (PDF, JPG, PNG)</small>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--outline" onclick="hideActivityModal()">Cancel</button>
+                            <button type="submit" class="btn btn--primary">Submit for Approval</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portfolio Preview Modal -->
+        <div id="portfolioModal" class="modal hidden">
+            <div class="modal-overlay" onclick="hidePortfolioModal()"></div>
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h3>Digital Portfolio Preview</h3>
+                    <div class="modal-actions">
+                        <button class="btn btn--outline btn--sm" onclick="downloadPortfolio()">
+                            <i class="fas fa-download"></i>
+                            Download PDF
+                        </button>
+                        <button class="btn btn--primary btn--sm" onclick="sharePortfolio()">
+                            <i class="fas fa-share"></i>
+                            Share Link
+                        </button>
+                        <button class="modal-close" onclick="hidePortfolioModal()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="portfolio-preview" id="portfolioPreview">
+                        <!-- Portfolio content will be generated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Indicator -->
+        <div id="loadingIndicator" class="loading-overlay hidden">
+            <div class="loading-spinner">
+                <i class="fas fa-spinner fa-spin"></i>
+                <span>Loading...</span>
+            </div>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toastContainer" class="toast-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
